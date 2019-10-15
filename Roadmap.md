@@ -10,10 +10,12 @@
  * Have all workers auto-update from server
  * Ensure network is robust to outages
  * Add status web page to server to check current load and connections
-## Version 2.1 - _In Progress_
+## Version 2.1 - _Complete_
  * Improve server status page to be more user friendly
  * Include a time history of performance
  * Include Chart.js for a better UI display
- * Add web portal to update server remotely
  * Clear stale payloads
  * Cancel all jobs on server and workers
+## Version 2.2
+ * Improve load balancing
+ * Add worker information to status page
