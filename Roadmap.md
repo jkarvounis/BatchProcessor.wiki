@@ -16,6 +16,5 @@
  * Include Chart.js for a better UI display
  * Clear stale payloads
  * Cancel all jobs on server and workers
-## Version 2.2
- * Improve load balancing
+## Version 2.2 - _Complete_
  * Add worker information to status page
